@@ -1,0 +1,6 @@
+{
+  "name": "Baby Tana",
+  "description": "Tienda en línea de ropa, calzado y accesorios para bebé e infantil, con una interfaz de alta conversión inspirada en Carter's.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
